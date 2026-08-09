@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - ANU Alumni Association</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #EAF3FC 0%, #F3FAF6 100%);
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #0B4F9E;
+            padding-bottom: 20px;
+        }
+        h1 {
+            color: #0B4F9E;
+            font-size: 2em;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 0.95em;
+        }
+        h2 {
+            color: #07306A;
+            font-size: 1.4em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: #2F7D5D;
+            font-size: 1.1em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            background: #EFFBF3;
+            padding: 15px;
+            border-left: 4px solid #7FC8A9;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .contact-box {
+            background: #EAF3FC;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            border: 1px solid #0B4F9E;
+        }
+        .contact-box h3 {
+            color: #0B4F9E;
+        }
+        .contact-box p {
+            margin-bottom: 6px;
+            text-align: left;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #999;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">Acharya Nagarjuna University Alumni Association</p>
+            <p class="subtitle">Effective Date: September 2026</p>
+        </header>
+
+        <section>
+            <h2>1. Introduction</h2>
+            <p>
+                The Acharya Nagarjuna University Alumni Association ("we," "us," "our," or "Association") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application ("App").
+            </p>
+            <p>
+                Please read this Privacy Policy carefully. If you do not agree with our policies and practices, please do not use our App.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Information We Collect</h2>
+            
+            <h3>2.1 Information You Provide Directly</h3>
+            <p>We collect the following information when you register or interact with the App:</p>
+            <ul>
+                <li><strong>Personal Information:</strong> Name, email address, mobile phone number</li>
+                <li><strong>Academic Information:</strong> Course, degree, department, year of passing (for alumni), hall ticket number</li>
+                <li><strong>Registration Details:</strong> Applicant type (student or alumnus), category, services selected, meeting attendance preference</li>
+                <li><strong>Payment Information:</strong> Transaction status and amount paid (processing through UPI; we do not store card details)</li>
+            </ul>
+
+            <h3>2.2 Information Collected Automatically</h3>
+            <ul>
+                <li>Device information (OS, device model, app version)</li>
+                <li>Timestamps of registration and app usage</li>
+                <li>QR codes generated for identification purposes</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. How We Use Your Information</h2>
+            <p>We use the information we collect for the following purposes:</p>
+            <ul>
+                <li>To process your registration and issue a unique registration ID</li>
+                <li>To manage membership records and alumni database</li>
+                <li>To facilitate payment processing for fees and services</li>
+                <li>To generate and issue Golden Jubilee commemorative certificates</li>
+                <li>To organize and communicate about alumni events and meetings</li>
+                <li>To send updates about university news and alumni programs</li>
+                <li>To maintain accurate attendance records for alumni events</li>
+                <li>To analyze app usage and improve our services</li>
+                <li>To comply with legal and regulatory obligations</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Data Security</h2>
+            <p>
+                We implement appropriate technical and organizational measures to protect your personal data against unauthorized access, alteration, disclosure, or destruction. However, please note that no method of transmission over the Internet or electronic storage is 100% secure.
+            </p>
+            <div class="highlight">
+                <strong>Current Status:</strong> The App currently operates with in-memory data storage for demonstration purposes. In production, all data will be stored securely on encrypted servers with industry-standard security protocols.
+            </div>
+        </section>
+
+        <section>
+            <h2>5. Data Retention</h2>
+            <p>
+                We retain your personal data for as long as necessary to fulfill the purposes for which it was collected, including to satisfy any legal, accounting, or reporting requirements. Your registration and membership records will be retained in our database for alumni network and historical purposes.
+            </p>
+            <p>
+                You may request deletion of your data at any time by contacting us using the details provided below.
+            </p>
+        </section>
+
+        <section>
+            <h2>6. Your Rights</h2>
+            <p>You have the right to:</p>
+            <ul>
+                <li><strong>Access:</strong> Request a copy of the personal data we hold about you</li>
+                <li><strong>Correction:</strong> Request that we correct inaccurate or incomplete data</li>
+                <li><strong>Deletion:</strong> Request deletion of your personal data (subject to legal obligations)</li>
+                <li><strong>Opt-out:</strong> Unsubscribe from promotional communications at any time</li>
+                <li><strong>Withdraw Consent:</strong> Withdraw your consent for data processing (where applicable)</li>
+            </ul>
+            <p>
+                To exercise any of these rights, please contact us using the contact information provided at the end of this policy.
+            </p>
+        </section>
+
+        <section>
+            <h2>7. Sharing of Information</h2>
+            <p>
+                We do not sell, trade, or rent your personal information to third parties. We may share your information only in the following circumstances:
+            </p>
+            <ul>
+                <li><strong>University Administration:</strong> With Acharya Nagarjuna University for alumni network and institutional purposes</li>
+                <li><strong>Payment Processors:</strong> With UPI payment providers solely to process transactions</li>
+                <li><strong>Legal Compliance:</strong> When required by law or to protect our legal rights</li>
+                <li><strong>Aggregated Data:</strong> We may share anonymized, aggregated statistics about alumni for analytical purposes</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>8. Cookies and Tracking</h2>
+            <p>
+                The App does not use cookies or tracking technologies. All data is processed locally on your device or transmitted securely to our servers for registration purposes only.
+            </p>
+        </section>
+
+        <section>
+            <h2>9. Third-Party Links</h2>
+            <p>
+                The App may contain links to external websites and resources. We are not responsible for the privacy practices of these third-party sites. Please review their privacy policies before providing any personal information.
+            </p>
+        </section>
+
+        <section>
+            <h2>10. Children's Privacy</h2>
+            <p>
+                The App is intended for alumni and current students of Acharya Nagarjuna University. We do not knowingly collect personal data from children under 13 years of age. If we become aware of such collection, we will take immediate steps to delete the information.
+            </p>
+        </section>
+
+        <section>
+            <h2>11. Changes to This Privacy Policy</h2>
+            <p>
+                We reserve the right to update or modify this Privacy Policy at any time. Changes will be effective upon posting to the App. Your continued use of the App after such modifications constitutes your acceptance of the updated Privacy Policy. We encourage you to review this policy periodically.
+            </p>
+        </section>
+
+        <section>
+            <h2>12. Contact Us</h2>
+            <div class="contact-box">
+                <h3>For Privacy Concerns or Data Requests:</h3>
+                <p><strong>Email:</strong> alumni@anu.edu.in</p>
+                <p><strong>Phone:</strong> +91 863 234 5100</p>
+                <p><strong>Address:</strong> Acharya Nagarjuna University<br>Guntur, Andhra Pradesh, India</p>
+                <p><strong>Data Protection Officer:</strong> Available upon request</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Acharya Nagarjuna University Alumni Association. All rights reserved.</p>
+            <p>This Privacy Policy is provided for information purposes and complies with applicable data protection regulations.</p>
+        </footer>
+    </div>
+</body>
+</html>
